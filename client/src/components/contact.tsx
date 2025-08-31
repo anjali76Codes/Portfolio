@@ -146,7 +146,7 @@ export default function Contact() {
                     <div>
                       <h4 className="font-medium text-foreground">Email</h4>
                       <p className="text-sm text-muted-foreground">
-                        anjali.gupta@example.com
+                        anjaligupta92958@gmail.com
                       </p>
                     </div>
                   </div>
@@ -162,7 +162,7 @@ export default function Contact() {
                     <div>
                       <h4 className="font-medium text-foreground">Phone</h4>
                       <p className="text-sm text-muted-foreground">
-                        +1 (555) 123-4567
+                        +91 7620179877
                       </p>
                     </div>
                   </div>
@@ -178,7 +178,7 @@ export default function Contact() {
                     <div>
                       <h4 className="font-medium text-foreground">Location</h4>
                       <p className="text-sm text-muted-foreground">
-                        San Francisco, CA
+                     Thane,Mumbai
                       </p>
                     </div>
                   </div>
@@ -191,18 +191,14 @@ export default function Contact() {
               <h4 className="font-medium text-foreground mb-4">Follow Me</h4>
               <div className="flex space-x-4">
                 {[
-                  { icon: Github, href: "https://github.com", name: "GitHub" },
+                  { icon: Github, href: "https://github.com/anjali76Codes", name: "GitHub" },
                   {
                     icon: Linkedin,
-                    href: "https://linkedin.com",
+                    href: "https://linkedin.com/in/anjaligupta76",
                     name: "LinkedIn",
                   },
-                  { icon: Twitter, href: "https://twitter.com", name: "Twitter" },
-                  {
-                    icon: Instagram,
-                    href: "https://instagram.com",
-                    name: "Instagram",
-                  },
+                  { icon: Twitter, href: "https://x.com/home", name: "Twitter" },
+                 
                 ].map(({ icon: Icon, href, name }) => (
                   <a
                     key={name}
