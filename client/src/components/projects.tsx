@@ -91,7 +91,7 @@ const projects = [
       "Real-time AI document validation detecting forgeries and cross-verifying data.",
     image: "/images/prj/sealsure.png",
     technologies: ["React", "Node.js", "Tailwind CSS", "OCR", "API Integration"],
-    category: [ "AI/ML"],
+    category: [ "AI/ML","fullstack"],
     year: "2023",
     github: "https://github.com/anjali76Codes/Intelligent_Document_Processing",
     demo: "https://drive.google.com/file/d/1CB4x2WQ-WL7_lCMlgNymSYf5N8TSLb7P/view?usp=drive_link",
@@ -111,7 +111,7 @@ const projects = [
     technologies: ["Phi Agent", "Google Generative AI", "Streamlit", "DuckDuckGo API"],
     category: ["AI/ML"],
     year: "2024",
-    github: "#",
+    github: "https://github.com/anjali76Codes/Agent-Project-Smart-Video-Analyzer",
     demo: "#",
     features: [
       "Contextual scene understanding",
@@ -119,23 +119,48 @@ const projects = [
       "Generates summarized insights"
     ]
   },
-  {
-    id: 7,
-    title: "Portfolio Website",
-    description:
-      "Personal portfolio with modern design, smooth animations, and dark/light mode toggle.",
-    image: "/images/prj/portfolio.png",
-    technologies: ["React", "Tailwind CSS", "Framer Motion"],
-    category: ["web"],
-    year: "2024",
-    github: "https://github.com/anjali76Codes",
-    demo: "https://anjali76codes.vercel.app/",
-    features: [
-      "Modern UI with smooth animations",
-      "Responsive design for all devices",
-      "Dark & light mode toggle"
-    ]
-  },
+ {
+  id: 7,
+  title: "ToolSuite",
+  description:
+    "A unified, intuitive web platform offering a suite of productivity tools for developers, designers, students, and everyday users. Features include online terminals, data converters, graphic generators, and more.",
+  image: "/images/prj/toolsuite.png", // Update with actual image path
+  technologies: [
+    "React",
+    "Tailwind CSS",
+    "Framer Motion",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JWT",
+    "Python",
+    "SQLite3"
+  ],
+  category: ["web", "Full Stack"],
+  year: "2024",
+  github: "https://github.com/anjali76Codes/ToolSuite",
+  demo: "https://drive.google.com/file/d/179IpqkGFL1-3VnhEyQBRuCkGNVCzX1jY/view?usp=sharing",
+  features: [
+    "Secure user authentication and subscription system",
+    "Online Linux terminal for basic command execution",
+    "SQL query simulator with mock data generation",
+    "User dashboard with saved tools and preferences",
+    "Daily/weekly productivity challenges (typing tests, coding puzzles)",
+    "QR & barcode generator",
+    "Color palette tools (including pick from image)",
+    "Image format converter with batch processing",
+    "Universal format converter (JSON, CSV, YAML, XML)",
+    "Data formatter and validator for multiple data types",
+    "API testing tool with dummy API documentation",
+    "Developer community for sharing and upvoting tools"
+  ],
+  futureFeatures: [
+    "Cloud storage integration for file management",
+    "Team collaboration with shared workspaces",
+    "Automatic API documentation generation from code"
+  ]
+}
+,
 ];
 
 export default function Projects() {
