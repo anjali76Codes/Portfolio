@@ -12,12 +12,10 @@ import {
   Github,
   Linkedin,
   Twitter,
-  Instagram,
 } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { apiRequest } from "@/lib/queryClient";
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -68,22 +66,16 @@ export default function Contact() {
 
   const onSubmit = async (data: ContactForm) => {
     setIsSubmitting(true);
-    try {
-      await apiRequest("POST", "/api/contact", data);
+    // Simulating a delay like an API call
+    setTimeout(() => {
       toast({
         title: "Message sent successfully!",
-        description: "Thank you for your message. I'll get back to you soon.",
+        description:
+          "This is a dummy message. You can reach out to us using our email or contact number.",
       });
       reset();
-    } catch (error) {
-      toast({
-        title: "Error sending message",
-        description: "Something went wrong. Please try again later.",
-        variant: "destructive",
-      });
-    } finally {
       setIsSubmitting(false);
-    }
+    }, 1500); // Simulate 1.5 seconds delay for dummy message
   };
 
   return (
@@ -113,7 +105,7 @@ export default function Contact() {
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Ready to start a project together? Let's discuss how I can help
-            bring your ideas to life
+            bring your ideas to life.
           </p>
         </div>
 
@@ -178,7 +170,7 @@ export default function Contact() {
                     <div>
                       <h4 className="font-medium text-foreground">Location</h4>
                       <p className="text-sm text-muted-foreground">
-                     Thane,Mumbai
+                        Thane, Mumbai
                       </p>
                     </div>
                   </div>
@@ -198,7 +190,6 @@ export default function Contact() {
                     name: "LinkedIn",
                   },
                   { icon: Twitter, href: "https://x.com/home", name: "Twitter" },
-                 
                 ].map(({ icon: Icon, href, name }) => (
                   <a
                     key={name}
@@ -262,9 +253,8 @@ export default function Contact() {
                     <Input
                       id="subject"
                       {...register("subject")}
-                      placeholder="What's this about?"
+                      placeholder="Subject (optional)"
                       className="mt-2"
-                      data-testid="input-subject"
                     />
                   </div>
 
@@ -273,10 +263,9 @@ export default function Contact() {
                     <Textarea
                       id="message"
                       {...register("message")}
-                      placeholder="Tell me about your project..."
-                      rows={5}
-                      className="mt-2 resize-none"
-                      data-testid="textarea-message"
+                      placeholder="Your message"
+                      rows={4}
+                      className="mt-2"
                     />
                     {errors.message && (
                       <p className="text-sm text-destructive mt-1">
@@ -285,14 +274,8 @@ export default function Contact() {
                     )}
                   </div>
 
-                  <Button
-                    type="submit"
-                    size="lg"
-                    disabled={isSubmitting}
-                    className="w-full transform hover:scale-105 transition-all duration-200"
-                    data-testid="button-submit"
-                  >
-                    {isSubmitting ? "Sending..." : "Send Message"}
+                  <Button type="submit" disabled={isSubmitting}>
+                    {isSubmitting ? "Submitting..." : "Send Message"}
                   </Button>
                 </form>
               </CardContent>
